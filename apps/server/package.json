@@ -1,0 +1,24 @@
+{
+  "name": "@telegram-search/server",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@telegram-search/common": "workspace:*",
+    "@telegram-search/core": "workspace:*",
+    "@telegram-search/observability": "workspace:*",
+    "@telegram-search/bot": "workspace:*",
+    "dotenv": "^16.5.0",
+    "h3": "^1.15.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@telegram-search/bot",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "tsc -w",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@telegram-search/common": "workspace:*",
+    "@telegram-search/core": "workspace:*",
+    "grammy": "^1.34.0"
+  }
+}

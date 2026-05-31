@@ -1,0 +1,32 @@
+{
+  "name": "@telegram-search/core",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "tsc -w",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mtproto/core": "^6.3.0",
+    "@telegram-search/common": "workspace:*",
+    "@telegram-search/observability": "workspace:*",
+    "@telegram-search/schema": "workspace:*",
+    "drizzle-orm": "^0.41.0",
+    "openai": "^6.39.1",
+    "pg": "^8.21.0",
+    "telegram": "^2.26.22",
+    "vector": "^0.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1"
+  }
+}

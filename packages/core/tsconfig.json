@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "composite": true,
+    "types": ["node"]
+  },
+  "include": ["src", "env.d.ts"],
+  "references": [
+    { "path": "../common" },
+    { "path": "../schema" },
+    { "path": "../observability" }
+  ]
+}

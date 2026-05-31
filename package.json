@@ -1,0 +1,44 @@
+{
+  "name": "TGSearch",
+  "version": "1.0.0",
+  "description": "Self-hosted Telegram chat history backup, search, and analysis with AI capabilities",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "start": "pnpm -F @telegram-search/server dev & pnpm -F @telegram-search/web dev",
+    "server:dev": "pnpm -F @telegram-search/server dev",
+    "server:build": "pnpm -F @telegram-search/server build",
+    "web:dev": "pnpm -F @telegram-search/web dev",
+    "web:build": "pnpm -F @telegram-search/web build",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "pnpm -r typecheck",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio"
+  },
+  "keywords": ["telegram", "search", "backup", "ai"],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.5.0",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "drizzle-kit": "^0.31.0",
+    "eslint": "^9.0.0",
+    "tsdown": "^0.16.0",
+    "tsx": "^4.19.0",
+    "typescript": "^6.0.3",
+    "vitest": "^3.0.0"
+  }
+}
